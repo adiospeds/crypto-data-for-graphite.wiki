@@ -1,0 +1,2 @@
+Welcome to the crypto-data-for-graphite wiki!
+This project collects data from Crypto sites using their api and sends this data to the graphiteapp/graphite-statsd docker instance running on my machine for crypto data analysis - You may have to create ur own graphana instance to view these graphs.
